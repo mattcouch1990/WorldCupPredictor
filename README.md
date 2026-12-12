@@ -84,6 +84,9 @@ Adjust the commands to match your setup if they differ. See `README-deployment.m
 
 Built using Claude Code
 
+<img width="1392" height="498" alt="image" src="https://github.com/user-attachments/assets/ceb47ddb-31f0-481f-90f4-d34368dc0997" />
+Leaderboard example
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
